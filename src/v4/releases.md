@@ -35,7 +35,7 @@ versions [supported by LaraGram](/v4/database#introduction).
 |---------|-----------|-----------------|--------------------|----------------------|----------------------------------------|
 | 3       | 8.2 - 8.5 | July 17th, 2025 | February 1th, 2027 | July 1th, 2027       | <Badge type="tip" text="Stable" />     |
 | 4       | 8.3 - 8.6 | July 16th, 2026 | February 1th, 2028 | July 1th, 2028       | <Badge type="tip" text="Stable " />    |
-| 5       | 8.4 - 8.5 | Q2 2027         | Q4 2028            | Q2 2028              | <Badge type="info" text="Upcoming " /> |
+| 5       | 8.4 - 8.6 | Q2 2027         | Q4 2028            | Q2 2028              | <Badge type="info" text="Upcoming " /> |
 
 </div>
 
